@@ -1,5 +1,5 @@
-1.TIM2 为第二次作业第1项
+XNUSB为第三次作业第一项 USB
 
-2.PWM 为第二次作业第2项（PSC=7 ARR=999 ）（PSC=71 ARR=19999 CCR=500+（angle*2000/180））
+UART1为第三次作业第一项 串口
 
-3.RegularSingleConversation 为第二次作业第3项
+string为第三次作业第二项 最长公共子串
